@@ -1,0 +1,10 @@
+# supabase CLI 作業物など
+.supabase/
+supabase/.branches
+supabase/.temp
+supabase/.volumes
+supabase/docker
+supabase/.history
+
+# 開発用envはコミットしない
+.env
